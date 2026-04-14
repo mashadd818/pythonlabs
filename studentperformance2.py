@@ -1,3 +1,4 @@
+#після рефакторингу
 class CourseConfig:
     def __init__(self, max_it_score, max_lab_score, lab_count, auto_exam_threshold):
         self.max_it_score = max_it_score
