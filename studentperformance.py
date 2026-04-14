@@ -1,3 +1,4 @@
+#до рефакторингу коду
 class StudentPerformance:
     def __init__(self, name, course_config):
         # Ініціалізація об'єкта студента.
